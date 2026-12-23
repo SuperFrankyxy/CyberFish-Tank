@@ -18,9 +18,12 @@
 •	软件渲染 + 双核并行 + 局部刷新，在模拟环境下每帧渲染约 7～8 毫秒，目标帧率 30 帧/秒。
 
  <img width="295" height="295" alt="image" src="https://github.com/user-attachments/assets/26cf56b4-acd4-4b96-92e8-84d27fc631a3" />
+
 图 1  鱼缸画面（电脑模拟，1:1）：潜水员拎着龙虾上浮
 
+
 <img width="1441" height="482" alt="image" src="https://github.com/user-attachments/assets/1359d1e0-e553-4c6b-94b3-9f376109a96f" />
+
 图 2  鱼缸画面，可以自定义显示什么生物种类
 
 2. 快速上手

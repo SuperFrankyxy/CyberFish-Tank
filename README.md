@@ -33,6 +33,11 @@
 
 图 1  鱼缸画面（电脑模拟，1:1）：潜水员拎着龙虾上浮
 
+<img width="475" height="475" alt="image" src="https://github.com/user-attachments/assets/7aa945c9-6695-4a08-8709-708efe70ee12" />
+
+图 2  鱼缸设置画面（可随意增减生物）
+
+
 ## 2. 快速上手
 
 ### 2.1 硬件
